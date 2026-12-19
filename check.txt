@@ -1,0 +1,3 @@
+# TCB Stories robot
+Posts the daily Story at 6 AM local time (London, Paris, Dubai).
+Images go in stories/<date>/<town>.jpg. Run log: state/last-run.json.
